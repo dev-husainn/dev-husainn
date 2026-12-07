@@ -1,41 +1,104 @@
-### Hi Developers 👋
+# Hi, I'm Husain Ahmad 👋
 
-[![YouTube Badge](https://img.shields.io/badge/YouTube-Husain-red)](https://www.youtube.com/channel/UCITUGN6nDr5HLHQjMoCBbug)
-[![Linkedin Badge](https://img.shields.io/badge/-Husain-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/aakash--01629954/)](https://www.linkedin.com/in/husainn-ahmad-7b24a222b/)
-[![Website Badge](https://img.shields.io/badge/WebSite-Husain-green)](https://www.akash)
-[![Website Badge](https://img.shields.io/badge/StackOverflow-Husain-yellow)](https://stackoverflow.com/users/18286829/armaan-ahmad)
+### Aspiring Data Analyst | Data Science Enthusiast | Machine Learning
 
-I'm
-Full Stack Developer
-The crossover between design and programming has always been of interest to me, I've been lucky enough to work alongside some talented teams on a number of high profile websites. I have a wide range of skills that include back-end development using open source technologies (NodeJs, Python), design (working closely with designers), front-end development (React, Angular9, ReactJs, HTML5, CSS3, Javascript, Responsive, UX),database(MongoDB,cassendra,Mysql), 
+I'm an MCA Data Science student passionate about transforming raw data into meaningful insights and solving real-world business problems through data analytics and machine learning.
 
+I enjoy working with datasets, exploring patterns, building interactive dashboards, and developing predictive models.
 
-![Visitor Count](https://profile-counter.glitch.me/ArmaanDeos/count.svg)
+---
 
-<div>
-  <h4>🏆 Github Profile Trophy</h4>
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=ArmaanDeos&column=7"/>
-  </a>
-</div>
+### 🚀 About Me
 
-Languages and Tools: 
+- 🎓 Pursuing MCA in Data Science
+- 📊 Interested in Data Analytics, Business Intelligence & Data Science
+- 🐍 Working with Python, SQL and Machine Learning
+- 📈 Building interactive dashboards using Power BI
+- 🤖 Exploring predictive modeling and statistical analysis
+- 💡 Focused on solving real-world business problems through data
 
-<img alt="Adobe XD" src="https://img.shields.io/badge/adobexd-%23FF26BE.svg?style=flat-square&logo=adobexd&logoColor=white"/> <img alt="Figma" src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white"/> <img alt="Bootstrap" src="https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=flat-square&logo=bootstrap&logoColor=white"/> <img alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=java&logoColor=white"/> <img alt="PHP" src="https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white"/> <img alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white"/> <img alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white"/> <img alt="NodeJS" src="https://img.shields.io/badge/node.js-%2343853D.svg?style=flat-square&logo=node-dot-js&logoColor=white"/> <img alt="React" src="https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB"/> <img alt="Angular" src="https://img.shields.io/badge/angular-%23DD0031.svg?flat-square&logo=angular&logoColor=white"/> <img alt="Azure" src="https://img.shields.io/badge/azure-%230072C6.svg?style=flat-square&logo=azure-devops&logoColor=white"/> <img alt="MySQL" src="https://img.shields.io/badge/mysql-%2300f.svg?style=flat-square&logo=mysql&logoColor=white"/> <img alt="MongoDB" src ="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white"/>
+---
 
-![](https://activity-graph.herokuapp.com/graph?username=ArmaanDeos&theme=react-dark&area=true)
-<!--
-**Aakashdeveloper/Aakashdeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠️ Technical Skills
 
+**Programming & Data Analysis**
+- Python
+- Pandas
+- NumPy
+- SQL
+- Advanced Excel
 
--->
+**Data Visualization & BI**
+- Power BI
+- DAX
+- Matplotlib
+- Data Modeling
+- Dashboard Development
 
+**Machine Learning**
+- Scikit-learn
+- TensorFlow
+- Regression & Classification
+- Feature Engineering
+- Model Evaluation
+- XGBoost
+- SHAP
 
+**Statistics**
+- Probability
+- Statistical Analysis
+- Hypothesis Testing
+- A/B Testing
 
+**Databases & Tools**
+- MySQL
+- MongoDB
+- Git & GitHub
+- Jupyter Notebook
+- Google Colab
+- VS Code
 
+---
 
+### 📂 Featured Projects
 
+**1. Airline Delay Analysis – Power BI**
+- Multi-page interactive dashboard
+- Airline operational performance analysis
+- Delay trends and root-cause analysis
 
+**2. Seller Return Rate Analytics**
+- E-commerce return analysis
+- Seller and regional performance analysis
+- Business intelligence and revenue leakage insights
 
+**3. Credit Risk Assessment with Explainable AI**
+- Loan default prediction
+- XGBoost and SMOTE
+- Model explainability using SHAP
 
+**4. Retail Sales Forecasting & Demand Intelligence**
+- Time-series analysis
+- Sales forecasting using Machine Learning
+- Power BI business intelligence dashboard
 
+---
+
+### 📜 Certifications
+
+- Google Advanced Data Analytics
+- IBM Machine Learning
+- Google Business Intelligence
+- SQL for Data Science – UC Davis
+- Learn Python Programming – Udemy
+
+---
+
+### 🔗 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/husain-ahmad-523569294
+- GitHub: https://github.com/dev-husainn
+
+---
+
+⭐ Always learning, building, and exploring the world of data!
