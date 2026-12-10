@@ -96,7 +96,7 @@ I enjoy working with datasets, exploring patterns, building interactive dashboar
 
 ### 🔗 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/husain-ahmad-523569294
+- husain.ahmad.deos@gmail.com
 - GitHub: https://github.com/dev-husainn
 
 ---
