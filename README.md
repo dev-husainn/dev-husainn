@@ -1,6 +1,6 @@
  <h1 align="center">Hi, I'm Husain Ahmad 🧑‍💻 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
   
-<h3 align="center">   
+<h3 align="center">      
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00F5D4&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;Data+Science+Enthusiast;Machine+Learning+Practitioner;Full+Stack+%7C+MERN+Stack+Developer;Turning+Data+into+Decisions" alt="Typing SVG" /> 
 </h3>
 
